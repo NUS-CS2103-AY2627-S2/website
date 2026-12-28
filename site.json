@@ -22,7 +22,7 @@
     "diagrams/*",
     "book/diagrams/*",
     ".git/*",
-    "AGENT.md",
+    "AGENTS.md",
     "CLAUDE.md"
   ],
   "pages": [
