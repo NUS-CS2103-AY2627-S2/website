@@ -21,7 +21,9 @@
     "*.bkp",
     "diagrams/*",
     "book/diagrams/*",
-    ".git/*"
+    ".git/*",
+    "AGENT.md",
+    "CLAUDE.md"
   ],
   "pages": [
     {"src": "index.md",
