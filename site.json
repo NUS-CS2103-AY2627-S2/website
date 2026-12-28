@@ -23,7 +23,9 @@
     "book/diagrams/*",
     ".git/*",
     "AGENTS.md",
-    "CLAUDE.md"
+    "CLAUDE.md",
+    "book/AGENTS.md",
+    "book/CLAUDE.md"
   ],
   "pages": [
     {"src": "index.md",
