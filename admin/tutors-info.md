@@ -25,7 +25,7 @@ Associate Professor (Education)<br>
 </div>
 
 -----------------------------
-
+<!--
 <div id="Michael" class="container">
   <div class="row bt-2">
     <div class="col-3">
@@ -47,7 +47,7 @@ Associate Professor (Education)<br>
 </div>
 
 -----------------------------
-<!--
+
 
 <div id="Prabhu" class="container">
   <div class="row bt-2">
@@ -68,7 +68,7 @@ Associate Professor (Education)<br>
 </div>
 </div>
 
-
+-->
 -----------------------------
 
 <div id="Ganesh" class="container">
@@ -93,7 +93,7 @@ Senior Lecturer<br>
 </div>
 </div>
 
--->
+
 <!--
 -----------------------------
 <div id="Eric" class="container">
@@ -117,7 +117,7 @@ Senior Lecturer<br>
 </div>
 
 
--->
+
 
 <div id="Anis" class="container">
   <div class="row bt-2">
@@ -137,7 +137,7 @@ Lecturer<br>
     </div>
   </div>
 </div>
-
+-->
 -----------------------------
 
 <div id="Tzer-Bin" class="container">
