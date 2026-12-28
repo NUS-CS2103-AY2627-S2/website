@@ -1,0 +1,1125 @@
+.indented {
+    padding-left: 20px;
+}
+
+.theme-card img {
+    width: 100%;
+}
+
+/* Scrollbar */
+
+.slim-scroll::-webkit-scrollbar {
+    width: 5px;
+}
+
+.slim-scroll::-webkit-scrollbar-thumb {
+    background: #808080;
+    border-radius: 20px;
+}
+
+.slim-scroll::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 20px;
+}
+
+.slim-scroll-blue::-webkit-scrollbar {
+    width: 5px;
+}
+
+.slim-scroll-blue::-webkit-scrollbar-thumb {
+    background: #00b0ef;
+    border-radius: 20px;
+}
+
+.slim-scroll-blue::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 20px;
+}
+
+/* Layout containers */
+
+#flex-body {
+    display: flex;
+    flex: 1;
+    align-items: start;
+}
+
+#content-wrapper {
+    flex: 1;
+    margin: 0 auto;
+    min-width: 0;
+    max-width: 1000px;
+    overflow-x: auto;
+    padding: 0.8rem 20px 0 20px;
+    transition: 0.4s;
+    -webkit-transition: 0.4s;
+}
+
+#site-nav,
+#page-nav {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: var(--sticky-header-height);
+    flex: 0 0 auto;
+    max-width: 300px;
+    max-height: calc(100vh - var(--sticky-header-height));
+    width: 300px;
+}
+
+#site-nav {
+    border-right: 1px solid var(--bs-border-color);
+    padding-bottom: 20px;
+    z-index: 999;
+}
+
+.site-nav-top {
+    margin: 0.8rem 0;
+    padding: 0 12px 12px 12px;
+}
+
+.nav-component {
+    overflow-y: auto;
+}
+
+#page-nav {
+    border-left: 1px solid var(--bs-border-color);
+}
+
+@media screen and (max-width: 1299.98px) {
+    #page-nav {
+        display: none;
+    }
+}
+
+/* Bootstrap medium(md) responsive breakpoint */
+@media screen and (max-width: 991.98px) {
+    #site-nav {
+        display: none;
+    }
+}
+
+/* Bootstrap small(sm) responsive breakpoint */
+@media (max-width: 767.98px) {
+    .indented {
+        padding-left: 10px;
+    }
+
+    #content-wrapper {
+        padding: 0 10px;
+    }
+}
+
+/* Bootstrap extra small(xs) responsive breakpoint */
+@media screen and (max-width: 575.98px) {
+    #site-nav {
+        display: none;
+    }
+}
+
+/* ============= site specific ============= */
+
+/* Hide site navigation when printing */
+@media print {
+    #site-nav {
+        display: none;
+    }
+
+    #page-nav {
+        display: none;
+    }
+
+    footer {
+        display: none;
+    }
+
+    /* Reduce font size when printing */
+    h1 {
+        font-size: 1.2rem !important;
+    }
+    h2 {
+        font-size: 1.0rem !important;
+    }
+    h3 {
+        font-size: 0.9rem !important;
+    }
+    h4 {
+        font-size: 0.8rem !important;
+    }
+    h5 {
+        font-size: 0.7rem !important;
+    }
+    body {
+        font-size: 0.65rem !important;
+    }
+    .btn {
+        font-size: 0.65rem !important;
+    }
+    img {
+        zoom: 0.8;  /* might not work on some browsers */
+    }
+}
+
+.tbg {  /* transparent white background for images */
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 8px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.mermaid {  /* transparent white background to support dark mode: mermaid renders dark text and lines */
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* Glossary-term highlight (show_term). A translucent wash rather than
+   bg-info-subtle: that utility's dark value (#032830) is darker than the dark
+   page background (#212529), so the badge disappears entirely. Translucency
+   needs no [data-bs-theme] override -- it tints whichever ground is behind it. */
+.bg-term-highlight {
+  background-color: rgba(13, 202, 240, 0.2);
+}
+[data-bs-theme="dark"] .bg-term-highlight {
+  background-color: rgba(13, 202, 240, 0.3);  /* ~1.9:1 against the dark page */
+}
+
+.important {
+    color: #980000;
+}
+
+.alt-java {
+    display: block;
+}
+
+.alt-python {
+    display: none;
+}
+
+.flat {
+    display: none;
+}
+
+.print-only {
+    display: none;
+}
+
+.indented-less {
+    padding-left: 10px;
+}
+
+.indented {
+    padding-left: 20px;
+}
+
+.indented-level1 {
+    padding-left: 20px;
+}
+
+.indented-level2 {
+    padding-left: 40px;
+}
+
+.indented-level3 {
+    padding-left: 60px;
+}
+
+.indented-level4 {
+    padding-left: 80px;
+}
+
+
+.callout {
+    position: relative;
+    z-index: 1000;
+    padding: 1rem;
+    background-color: #e6fff2;
+    border: 1px solid #198754;
+    border-radius: 0.5rem;
+    max-width: 600px;
+}
+
+/* Outer triangle (border color) */
+.callout::after {
+    content: "";
+    position: absolute;
+    bottom: -16px; /* slightly below the inner one */
+    left: 20px;
+    border-width: 16px 12px 0;
+    border-style: solid;
+    border-color: #198754 transparent transparent transparent;
+}
+
+/* Inner triangle (background color), slightly smaller to create "border" effect */
+.callout::before {
+    content: "";
+    position: absolute;
+    bottom: -14px;
+    left: 22px;
+    border-width: 14px 10px 0;
+    border-style: solid;
+    border-color: #e6fff2 transparent transparent transparent;
+    z-index: 1;
+}
+
+/* Give untyped <box> elements Bootstrap's bg-light background. */
+.alert.box-container.alert-default {
+    background-color: var(--bs-tertiary-bg); /* Very subtle gray */
+    /* Alternative: background-color: var(--bs-secondary-bg); for a slightly darker gray */
+}
+
+/* se-book-adapted chapter pages also load book/css/common.css, and they load
+   it after this file. It carries the pre-dark-mode version of the rule above:
+
+       .alert.box-container.alert-default {
+           background-color: rgba(var(--bs-light-rgb), var(--bs-bg-opacity));
+       }
+
+   --bs-light-rgb is a fixed 248,249,250 in both themes -- the mirror of the
+   --bs-dark-rgb problem handled further down -- so on those pages an untyped
+   <box> keeps a #f8f9fa ground on the dark page and the body text sits on it
+   at 1.24:1. The two rules have the same specificity, so there it simply wins
+   on order; scoping to dark takes it back. The same box on a /book/ page is
+   fine, because those pages load only this file.
+
+   Light mode needs no counterpart: --bs-tertiary-bg is #f8f9fa there, so both
+   rules already agree. */
+[data-bs-theme="dark"] .alert.box-container.alert-default {
+    background-color: var(--bs-tertiary-bg);  /* #2b3035, 10.2:1 for body text */
+}
+
+/* =========================================================
+   Custom panel types: purple, teal, pink, claude, codex
+
+   MarkBind interpolates <panel type="x"> straight into the class
+   names `text-bg-x`, `border-x` and `btn-outline-x`, so defining
+   those classes is enough to register a new panel type.
+
+   To add a type: copy one colour block below and add its three
+   class names to the grouped rules that follow.
+   ========================================================= */
+
+/* ---------- Colour blocks ----------
+   Header colours are deliberately identical in light and dark mode, which is
+   how the standard types behave. Only the body tint flips. Text colour is
+   picked the way Bootstrap does it: black unless white gives better contrast. */
+
+.text-bg-purple,
+.border-purple,
+.btn-outline-purple {
+    --mb-type: var(--bs-purple);         /* #6f42c1, white text at 6.5:1 */
+    --mb-type-rgb: 111, 66, 193;
+    --mb-type-fg: #fff;
+    --mb-type-body-bg: #f3eefc;
+    --mb-type-body-fg: #2a1a4a;
+}
+
+.text-bg-teal,
+.border-teal,
+.btn-outline-teal {
+    --mb-type: var(--bs-teal);           /* #20c997, black text at 9.9:1 */
+    --mb-type-rgb: 32, 201, 151;
+    --mb-type-fg: #000;                  /* light background, as with info/warning */
+    --mb-type-body-bg: #e8f9f3;
+    --mb-type-body-fg: #103b31;
+}
+
+.text-bg-pink,
+.border-pink,
+.btn-outline-pink {
+    --mb-type: #bd2a6b;                  /* deeper than --bs-pink (#d63384), which
+                                            leaves white text at exactly 4.50:1 */
+    --mb-type-rgb: 189, 42, 107;
+    --mb-type-fg: #fff;
+    --mb-type-body-bg: #fdeef5;
+    --mb-type-body-fg: #45102a;
+}
+
+.text-bg-claude,
+.border-claude,
+.btn-outline-claude {
+    --mb-type: #d97757;                  /* Claude orange, black text at 6.7:1 */
+    --mb-type-rgb: 217, 119, 87;
+    --mb-type-fg: #000;
+    --mb-type-body-bg: #f0eee6;          /* Anthropic cream */
+    --mb-type-body-fg: #3d2a1f;
+}
+
+/* Codex is the only gradient type, matching the blue-violet logo. The gradient
+   is clipped at #5e6ef4 rather than running to the logo's deepest blue so that
+   black header text clears 4.5:1 across the whole sweep (8.8:1 to 5.0:1). */
+.text-bg-codex,
+.border-codex,
+.btn-outline-codex {
+    --mb-type: #424bc5;
+    --mb-type-rgb: 66, 75, 197;
+    --mb-type-fg: #fff;
+    --mb-type-grad-a: #5b63d6;
+    --mb-type-grad-b: #2a34b5;
+    --mb-type-body-bg: #eef0ff;
+    --mb-type-body-fg: #1b1f4d;
+}
+
+
+[data-bs-theme="dark"] .text-bg-purple,
+[data-bs-theme="dark"] .border-purple,
+[data-bs-theme="dark"] .btn-outline-purple {
+    --mb-type-body-bg: #241b38;
+    --mb-type-body-fg: #e6e0f5;
+}
+
+[data-bs-theme="dark"] .text-bg-teal,
+[data-bs-theme="dark"] .border-teal,
+[data-bs-theme="dark"] .btn-outline-teal {
+    --mb-type-body-bg: #102b26;
+    --mb-type-body-fg: #d5f2e9;
+}
+
+[data-bs-theme="dark"] .text-bg-pink,
+[data-bs-theme="dark"] .border-pink,
+[data-bs-theme="dark"] .btn-outline-pink {
+    --mb-type-body-bg: #33121f;
+    --mb-type-body-fg: #f7dde9;
+}
+
+[data-bs-theme="dark"] .text-bg-claude,
+[data-bs-theme="dark"] .border-claude,
+[data-bs-theme="dark"] .btn-outline-claude {
+    --mb-type-body-bg: #2e1f17;
+    --mb-type-body-fg: #f5e6dc;
+}
+
+[data-bs-theme="dark"] .text-bg-codex,
+[data-bs-theme="dark"] .border-codex,
+[data-bs-theme="dark"] .btn-outline-codex {
+    --mb-type-btn: #9aa0fb;              /* #4a5cf0 is too dark on a dark page */
+    --mb-type-body-bg: #171a33;
+    --mb-type-body-fg: #dfe3ff;
+}
+
+/* ---------- Shared rules ---------- */
+
+/* Panel header (and its inner header-wrapper).
+   Bootstrap's own text-bg-* use !important, so these must too. */
+.text-bg-purple,
+.text-bg-teal,
+.text-bg-pink,
+.text-bg-claude,
+.text-bg-codex {
+    background-color: var(--mb-type) !important;
+    color: var(--mb-type-fg) !important;
+}
+
+/* Gradient header. MarkBind puts `text-bg-*` on BOTH the card header and its
+   inner header-wrapper, so painting the gradient on both would render two
+   independently-sized gradients and show a seam. Paint the outer header only
+   and let the wrapper show through. */
+.card-header.text-bg-codex {
+    background-image: linear-gradient(135deg,
+                                      var(--mb-type-grad-a),
+                                      var(--mb-type-grad-b));
+}
+
+.header-wrapper.text-bg-codex {
+    background-color: transparent !important;
+    background-image: none;
+}
+
+/* Card and header borders. */
+.border-purple,
+.border-teal,
+.border-pink,
+.border-claude,
+.border-codex {
+    border-color: var(--mb-type) !important;
+}
+
+/* Panel body. `border-*` sits on the .card element itself, so this selects
+   only panels of this type. Going through --bs-card-bg rather than styling
+   .card-body keeps the card's rounded bottom corners intact. */
+.card.border-purple,
+.card.border-teal,
+.card.border-pink,
+.card.border-claude,
+.card.border-codex {
+    --bs-card-bg: var(--mb-type-body-bg);
+    --bs-card-color: var(--mb-type-body-fg);
+}
+
+/* `peek` fades content out towards --bs-body-bg; match the body tint. */
+.card.border-purple .card-peek-collapsed::after,
+.card.border-teal .card-peek-collapsed::after,
+.card.border-pink .card-peek-collapsed::after,
+.card.border-claude .card-peek-collapsed::after,
+.card.border-codex .card-peek-collapsed::after {
+    background-image: linear-gradient(180deg, transparent, var(--mb-type-body-bg) 90%);
+}
+
+/* Minimized panels render as an outline button rather than a card. The button
+   draws its colour on the page background rather than on a filled header, so
+   a type whose header colour is too dark to read there can override just the
+   resting state via --mb-type-btn. Hover/active fill still uses --mb-type. */
+.btn-outline-purple,
+.btn-outline-teal,
+.btn-outline-pink,
+.btn-outline-claude,
+.btn-outline-codex {
+    --bs-btn-color: var(--mb-type-btn, var(--mb-type));
+    --bs-btn-border-color: var(--mb-type-btn, var(--mb-type));
+    --bs-btn-hover-color: var(--mb-type-fg);
+    --bs-btn-hover-bg: var(--mb-type);
+    --bs-btn-hover-border-color: var(--mb-type);
+    --bs-btn-focus-shadow-rgb: var(--mb-type-rgb);
+    --bs-btn-active-color: var(--mb-type-fg);
+    --bs-btn-active-bg: var(--mb-type);
+    --bs-btn-active-border-color: var(--mb-type);
+    --bs-btn-disabled-color: var(--mb-type-btn, var(--mb-type));
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: var(--mb-type-btn, var(--mb-type));
+}
+
+/* =========================================================
+   mdblock: rendered Markdown in a bordered, tinted box with a
+   'Copy as Markdown' button. Set in monospace so it reads as
+   "code with fancy formatting".
+
+   Colours reuse the Claude tokens defined for <panel type="claude">
+   above, so the two stay in step.
+   ========================================================= */
+
+.mdblock {
+    --mdblock-accent: #d97757;           /* Claude orange */
+    --mdblock-bg: #fcf5f2;               /* subtle tint of the accent */
+    --mdblock-fg: #3d2a1f;
+    --mdblock-border: rgba(217, 119, 87, 0.3);
+
+    position: relative;
+    font-family: var(--bs-font-monospace, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.9rem;
+    line-height: 1.55;
+    background-color: var(--mdblock-bg);
+    color: var(--mdblock-fg);
+    border: 1px solid var(--mdblock-border);
+    border-left: 3px solid var(--mdblock-accent);
+    border-radius: 6px;
+    padding: 1rem 1rem 0.25rem;
+    margin: 1rem 0;
+}
+
+[data-bs-theme="dark"] .mdblock {
+    --mdblock-bg: #2e1f17;               /* matches the claude panel body */
+    --mdblock-fg: #f5e6dc;
+    --mdblock-border: rgba(217, 119, 87, 0.45);
+}
+
+.mdblock > *:last-child {
+    margin-bottom: 0.75rem;
+}
+
+/* Headings inside stay monospace too, just heavier -- otherwise they snap
+   back to the body font and break the "it's all code" illusion. */
+.mdblock :is(h1, h2, h3, h4, h5, h6) {
+    font-family: inherit;
+    font-weight: 700;
+}
+
+/* Inline code sits on the tint rather than the page bg, so give it its own
+   slightly deeper shade instead of the site's default dark chip -- a dark
+   chip reads as a hole punched in the box. */
+.mdblock code.hljs.inline {
+    background-color: rgba(217, 119, 87, 0.14);
+    color: inherit;
+    font-size: 0.95em;
+}
+
+/* Fenced blocks keep MarkBind's own highlight.js styling untouched. That
+   theme is a DARK one: overriding the background to a light tint leaves
+   light-on-dark token colours stranded and the code becomes unreadable. */
+.mdblock pre {
+    margin-bottom: 1rem;
+}
+
+.mdblock blockquote {
+    border-left-color: var(--mdblock-border);
+}
+
+.mdblock-copy {
+    position: absolute;
+    top: 0.4rem;
+    right: 0.4rem;
+    font-family: var(--bs-font-sans-serif, system-ui, sans-serif);
+    font-size: 0.75rem;
+    line-height: 1;
+    padding: 0.3rem 0.55rem;
+    border: 1px solid var(--mdblock-border);
+    border-radius: 4px;
+    background: var(--mdblock-bg);
+    color: var(--mdblock-accent);
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.mdblock:hover .mdblock-copy,
+.mdblock-copy:focus {
+    opacity: 1;
+}
+
+.mdblock-copy:hover {
+    background: var(--mdblock-accent);
+    color: #fff;
+}
+
+
+
+/* =========================================================
+   Page summary lead-in: show_admin_summary and
+   show_project_summary_lead in common/admin.njk, plus the
+   schedule page's own summary block.
+
+   Hooked on a class rather than #summary because schedule/index.md
+   also carries <span id="summary"> wrappers around whole
+   container/row grids that must not pick up this colour.
+   ========================================================= */
+
+.summary-lead {
+    color: var(--bs-purple);             /* #6f42c1, 6.5:1 on white */
+}
+
+[data-bs-theme="dark"] .summary-lead {
+    color: #b69ae8;                      /* 6.4:1 on #212529; CSS `purple`
+                                            (#800080) manages only 1.6:1 */
+}
+
+
+/* =========================================================
+   Highlighted text (<mark>, written as ==text== in Markdown).
+
+   MarkBind picks its own highlighter yellow for light mode --
+   `mark { background-color: #ff0 }`, overriding Bootstrap's
+   pale #fff3cd -- but in dark mode it hands the ground back to
+   Bootstrap's --bs-highlight-bg, which is a dark olive,
+   #664d03. That sits only deltaE 50 from the #212529 page,
+   against light mode's 97, so the highlight stops doing the
+   one job a highlight has.
+
+   The gap is structural, not a careless pick. Yellow works on
+   white because it is nearly as *light* as the page and
+   differs almost entirely in chroma. Nothing can do that on a
+   dark page: no saturated colour exists down at the page's
+   L* 13, so on dark the only route to salience is lightness --
+   a bright ground with dark text, which is also what a real
+   highlighter pen looks like.
+
+   So dark mode inverts, exactly as .bg-white and .tbg do
+   further down: a light ground, with the light palette pinned
+   for everything sitting on it. #e6d000 lands deltaE 111 from
+   the page -- near light mode's 97, and short of pure #ff0,
+   which glares at 130.
+   ========================================================= */
+
+[data-bs-theme="dark"] {
+    --bs-highlight-bg: #e6d000;          /* was #664d03 */
+    --bs-highlight-color: #212529;       /* was #dee2e6; 9.8:1 on the gold */
+}
+
+/* MarkBind leaves mark's text at `color: inherit`, so a highlight takes
+   whatever colour its surroundings happen to carry. That is wrong wherever
+   the surroundings are coloured for a different ground: a text-bg-info
+   panel header, where the inherited colour is black, or a collapsed
+   cross-page panel title, whose rule below paints every descendant the
+   page's text colour. Pin mark to the paired token instead.
+
+   Unscoped, because light needs it too -- --bs-highlight-color is #212529
+   in both themes now, and without this a highlighted panel title inherits
+   the title's grey at 5.7:1 instead of the highlight's own 14.4:1. This
+   rule cannot beat an !important container rule on its own; see the
+   <mark> exclusions on the .card-title pair for the other half. */
+mark {
+    color: var(--bs-highlight-color);
+}
+
+
+/* Inline code inside a highlight. MarkBind already intends a translucent
+   chip here -- `mark code { background-color: rgba(255,255,255,.83) }` --
+   so the highlight tints it and the band reads as one continuous stripe.
+   That rule never wins: it is two element selectors, (0,0,2), while the
+   highlight.js theme's `.hljs.inline` is two classes, (0,2,0). So the code
+   keeps its ordinary chip instead -- #f8f8f8 in light, #444 in dark. On
+   yellow the accident passes for the intended thing; on the gold it punches
+   a dark hole straight through the highlight. One specificity fix serves
+   both themes.
+
+   Only the text colour needs a theme scope: light already pins #c2255c
+   further down, while dark would otherwise keep the code theme's #dcdcdc
+   on a near-white chip. Both are scoped to .no-lang, so a
+   language-highlighted snippet -- none are inside a mark today -- keeps its
+   own dark ground and its syntax colours rather than losing them to a chip
+   it cannot be read on. */
+mark code.hljs.no-lang {
+    background-color: rgba(255, 255, 255, 0.83);   /* #ffffd4 on yellow, #fbf7d4 on gold */
+}
+
+[data-bs-theme="dark"] mark code.hljs.no-lang {
+    color: #c2255c;                                /* 5.2:1 on the chip */
+}
+
+
+/* =========================================================
+   Theme-aware text on fixed-colour grounds.
+
+   Bootstrap flips text colours between light and dark but leaves the
+   `.bg-*` fills alone, so text that adapts drifts out of contrast
+   whenever it sits on a fill that does not. Each rule below re-pins
+   one such pair. See also the <mark> rule above, same family.
+   ========================================================= */
+
+/* `%%...%%` inside an amber header (tp-grading's marks allocations).
+   bg-warning is a fixed #ffc107 in both themes, so .dimmed fails on it
+   either way -- 1.3:1 in dark once it lightens to #adb5bd, and 2.8:1 in
+   light at its own grey. Darken rather than lighten, unscoped. */
+.bg-warning .dimmed,
+[data-bs-theme="dark"] .bg-warning .dimmed {   /* must out-rank the plain
+                                                  [data-bs-theme] .dimmed
+                                                  rule further down */
+    color: #5c4a00;                      /* 7.0:1 dark, 5.3:1 light */
+}
+
+/* .bg-info paints the ground only, and .badge's own default colour is
+   white -- 2.0:1, in both themes. Bootstrap's .text-bg-info pairs black
+   with the cyan; do the same for the badges that build the class from a
+   variable (`bg-{{ extStyle }}` and friends), which no source-level
+   rename can reach. */
+.badge.bg-info {
+    color: #000;                         /* 10.7:1 on #0dcaf0 */
+}
+
+/* Semantic text colours resolve from --bs-*-rgb, which is fixed, so they
+   land at 3.0-3.9:1 on the dark page. The matching *-text-emphasis
+   tokens are the theme-aware pair. !important because the rules being
+   overridden set the colour that way too. */
+[data-bs-theme="dark"] .text-danger    { color: var(--bs-danger-text-emphasis) !important; }
+[data-bs-theme="dark"] .text-success   { color: var(--bs-success-text-emphasis) !important; }
+[data-bs-theme="dark"] .mkb-text-red   { color: var(--bs-danger-text-emphasis) !important; }
+[data-bs-theme="dark"] .mkb-text-green { color: var(--bs-success-text-emphasis) !important; }
+
+/* Collapsed cross-page panel titles ("Admin -> tP -> ..."). Bootstrap
+   pins .btn-outline-secondary's --bs-btn-color to a fixed #6c757d,
+   giving 2.8:1 on the panel ground. The button's own colour cannot be
+   overridden -- MarkBind's Vue layer re-applies it -- so colour the
+   title inside it instead.
+
+   The `*` has to skip <mark> and its contents. A highlighted title
+   carries its own ground, so forcing the page's text colour onto it
+   paints light-on-highlight; the exclusion lets the mark rules above
+   supply the paired colour instead. !important plus (0,3,0) means
+   nothing on the mark side could win this by specificity. */
+[data-bs-theme="dark"] .morph-display-wrapper .card-title,
+[data-bs-theme="dark"] .morph-display-wrapper .card-title *:not(mark, mark *) {
+    color: var(--bs-body-color) !important;
+}
+
+/* Git-Mastery lesson/tour link badges (show_gm_lesson_link and
+   show_gm_tour_link). Previously an inline #e6f4ea, which stayed light
+   in dark mode; a translucent wash tints whichever ground is behind it,
+   so no [data-bs-theme] override is needed. Paired with
+   .text-success-emphasis at the call sites: 11.1:1 light, 5.6:1 dark. */
+.bg-gm-link {
+    background-color: rgba(var(--bs-success-rgb), 0.15);
+}
+
+
+/* Heading text paired with the info badges (`<span class="text-info">`).
+
+   Bootstrap's plain colour utilities are not theme-aware. `.text-info`
+   resolves to rgba(var(--bs-info-rgb), ...), and --bs-info-rgb is
+   declared exactly once, as 13,202,240 (#0dcaf0), with no
+   [data-bs-theme="dark"] counterpart -- the same trap as --bs-light-rgb
+   and --bs-dark-rgb further down. That cyan reads well on the dark page
+   but manages 2.0:1 on white, and light is the default theme, so this
+   was the site's worst contrast in the theme most readers see.
+
+   The theme-aware pair is --bs-info-text-emphasis, which Bootstrap 5.3
+   exposes as `.text-info-emphasis`. Relabelling every `.text-info` call
+   site across the site's markdown would be the by-the-book fix; pointing
+   the utility at the token is the cheap equivalent.
+
+   Bootstrap derives the light half of that token mechanically, as
+   shade-color($info, 60%), and #055160 lands so dark it reads almost
+   black beside body text. The value below is that same ladder taken one
+   step less far -- shade-color($info, 40%) -- which lifts it a long way
+   (Lab L* 31 -> 47, chroma 21 -> 28) while holding --bs-info's own hue.
+   Dark keeps Bootstrap's #6edff6, which measures well as it is.
+
+   Holding the hue is the point. The site pairs these labels with
+   `text-bg-info` badges and banners -- see admin/tp-expectations.md,
+   where an <h2 class="text-bg-info"> sits directly above a matching
+   <span class="text-info"> -- and that fill is --bs-info itself, fixed
+   at hue 190 in both themes. Anything off that hue reads as a second
+   colour beside the badge rather than the same one, which is what a
+   turquoise (hue 175) did here. Dark already works this way: #6edff6 is
+   the same hue as the fill, only lighter.
+
+   40% is also the last step that clears AA. These spans are not all
+   headings -- they also wrap 10.5px `<code>` marks and one 16px
+   regular-weight line -- so the 4.5:1 bar for normal text applies, and
+   shade 35% (#08839c) falls to 4.2:1 on a <box>.
+
+   Retuning the token rather than hard-coding a colour on `.text-info`
+   keeps everything that reaches it by another route in step --
+   `.text-info-emphasis`, `.alert-info`, `.list-group-item-info`. None
+   are in use today; a future .alert-info would sit at 4.34:1 on
+   --bs-info-bg-subtle, so give that one an explicit colour if it ever
+   turns up.
+
+   :not(.bg-info) spares the mid-semester survey bar charts, which stack
+   `text-info bg-info` deliberately so the filler dots stay invisible. */
+:root:not([data-bs-theme="dark"]) {
+    --bs-info-text-emphasis: #087990;                 /* was #055160 */
+}
+
+.text-info:not(.bg-info) {
+    color: var(--bs-info-text-emphasis) !important;   /* 5.1:1 light, 10.0:1 dark */
+}
+
+
+/* "Preparation" labels (:fas-hard-hat:) on the tool-setup pages, plus the
+   references to them in the task lists. CSS `purple` (#800080) reads well
+   on white at 9.4:1, so light mode is left exactly as authored; it is only
+   the dark page, at 1.4:1, that needs a lighter value. */
+.text-purple {
+    color: purple;
+}
+
+[data-bs-theme="dark"] .text-purple {
+    color: #b69ae8;                      /* 5.6:1 on the tertiary panel */
+}
+
+/* The "AI's impact on >>" label heading the per-topic commentary boxes.
+   Same shape: 8.3:1 on white, but 2.2:1 on the box's dark ground. */
+.ai-impact-label {
+    color: #0c1ff6;
+}
+
+[data-bs-theme="dark"] .ai-impact-label {
+    color: #6ea8fe;                      /* 7.4:1 on #051b11 */
+}
+
+/* .bg-white and .tbg are light surfaces in *both* themes -- a <pic> whose
+   transparent image needs a pale ground, with its caption sharing the
+   panel. Dark-mode body text lands on them at 1.3:1 and 1.15:1, so pin
+   the light palette for anything inside. The link colour is darker than
+   Bootstrap's #0d6efd, which manages only 3.0:1 on .tbg's translucent
+   ground once it composites over the dark page. */
+[data-bs-theme="dark"] .bg-white,
+[data-bs-theme="dark"] .tbg     { color: #212529; }   /* 15.4:1 white, 10.3:1 .tbg */
+
+[data-bs-theme="dark"] .bg-white a,
+[data-bs-theme="dark"] .tbg a   { color: #084298; }   /*  9.4:1 white,  6.3:1 .tbg */
+
+/* Semantic colours nested inside a highlight. Dark mode's tokens are
+   tuned for the dark page, so on the highlight's light ground they wash
+   out completely -- the old #f8d7da danger sits at 1.2:1 on the gold.
+   These are the light-theme emphasis values, the same ones .bg-white and
+   .tbg pin just above, for the same reason: the ground is light even
+   though the page is not.
+   !important because the .text-danger/.text-success rules above set the
+   colour that way too; this selector is the more specific of the two. */
+[data-bs-theme="dark"] mark .text-danger  { color: #58151c !important; }  /* 8.7:1 */
+[data-bs-theme="dark"] mark .text-success { color: #0a3622 !important; }  /* 8.6:1 */
+
+/* Links land in the same spot: the dark-mode link colour (#6ea8fe) drops
+   to 1.5:1 on the gold. #084298 is what .bg-white and .tbg already use. */
+[data-bs-theme="dark"] mark a { color: #084298; }                         /* 6.0:1 */
+
+
+/* =========================================================
+   Blocks that dissolve into the dark page.
+
+   These paint a fill rather than text, so nothing became
+   unreadable -- the decoration simply vanished. Each is fixed
+   by re-pointing the Bootstrap token the utility already
+   reads, which avoids having to out-shout its !important.
+   ========================================================= */
+
+/* Dark banners and pills: week pills on the timeline, the iP/tP section
+   headings, "Direction 1: Evolve", "[Key Exercise]", level thumbnails.
+   --bs-dark-rgb is a fixed 33,37,41 -- byte-identical to the dark page
+   background, so every one of these went to 1.00:1 as a block. Lifting
+   to #495057 (the theme's own border colour) reads as a raised bar at
+   1.9:1 and still carries white text at 8.2:1.
+
+   The navbar keeps the original: it already has a bottom border marking
+   it off, and it should not read as a floating slate bar. */
+[data-bs-theme="dark"] .bg-dark:not(.navbar) {
+    --bs-dark-rgb: 73, 80, 87;           /* #495057 */
+}
+
+/* Commentary and follow-up boxes. --bs-success-bg-subtle resolves to
+   #051b11 in dark mode, which is *darker* than the page -- the box read
+   as a hole punched in the background rather than a panel laid on it. A
+   translucent wash sits just above the page instead, and needs no
+   separate light-mode value. */
+[data-bs-theme="dark"] .bg-success-subtle {
+    --bs-success-bg-subtle: rgba(var(--bs-success-rgb), 0.15);
+}
+
+
+/* =========================================================
+   Light-mode contrast.
+
+   These are not dark-mode defects -- they measure the same in
+   both themes and simply never cleared AA on the light
+   palette. Light is scoped with :not([data-bs-theme="dark"])
+   or left unscoped where a more specific dark rule already
+   exists, so nothing here disturbs dark mode.
+   ========================================================= */
+
+/* Links. Bootstrap's #0d6efd is exactly 4.5:1 on white, which leaves no
+   margin: on any tinted ground -- the panel, callout and highlight-box
+   colours used across the site -- it falls to 3.5-4.3:1. One step darker
+   (Bootstrap's own link-hover blue) clears 4.9:1 on every ground in use.
+   Dark mode's #6ea8fe already measures well and is not touched. */
+:root:not([data-bs-theme="dark"]) {
+    --bs-link-color-rgb: 10, 88, 202;         /* #0a58ca, 6.4:1 on white */
+    --bs-link-hover-color-rgb: 8, 66, 152;    /* #084298 */
+    --bs-link-color: #0a58ca;                 /* .nav-link reads the hex token, */
+    --bs-link-hover-color: #084298;           /* not the -rgb one */
+}
+
+/* MarkBind's de-emphasis span (`%%...%%`). #777 is 4.48:1 on white and
+   3.78:1 on the tinted panel grounds it most often sits on. Unscoped:
+   MarkBind's own [data-bs-theme="dark"] .dimmed is more specific. */
+.dimmed {
+    color: #6a6a6a;                      /* 5.4:1 white, 4.6:1 worst panel */
+}
+
+/* MarkBind's inline red. Pure #f00 manages only 4.0:1 on white. */
+.mkb-text-red {
+    color: #d00000 !important;           /* 5.7:1 white, 4.8:1 worst panel */
+}
+
+/* Collapsed cross-page panel titles -- the light half of the pair whose
+   dark half is fixed above. Bootstrap's fixed #6c757d is 4.45:1 on the
+   panel ground. Same <mark> exclusion, for the same reason: on the
+   yellow highlight this grey reached only 5.7:1, where the highlight's
+   own near-black gives 14.4:1. */
+.morph-display-wrapper .card-title,
+.morph-display-wrapper .card-title *:not(mark, mark *) {
+    color: #5c636a !important;           /* 6.1:1 white, 5.1:1 on panel */
+}
+
+
+/* ---- Syntax highlighting -------------------------------------------
+   Both highlight.js themes ship tokens below AA against their own code
+   ground. MarkBind loads both sheets and switches them with the
+   `disabled` property, following the page theme. Note that the
+   [data-code-theme] attribute does NOT track which sheet is live -- it
+   stays "light" even in dark mode -- so these key off [data-bs-theme].
+   Hue is preserved throughout; only lightness moves. The inline-code
+   rule is light-only: the dark sheet sets no colour there, so inline
+   code inherits the body colour and already reads well.
+   -------------------------------------------------------------------- */
+
+/* Light theme, ground #f8f8ff. Comments fare worst, which is exactly
+   where a reader most needs to follow prose. */
+:root:not([data-bs-theme="dark"]) .hljs-comment,
+:root:not([data-bs-theme="dark"]) .hljs-quote,
+:root:not([data-bs-theme="dark"]) .hljs-meta           { color: #5c6370; }  /* 2.7 -> 5.7 */
+:root:not([data-bs-theme="dark"]) .hljs-link,
+:root:not([data-bs-theme="dark"]) .hljs-regexp         { color: #00701c; }  /* 3.6 -> 6.0 */
+:root:not([data-bs-theme="dark"]) .hljs-built_in,
+:root:not([data-bs-theme="dark"]) .hljs-builtin-name   { color: #005f80; }  /* 3.9 -> 6.7 */
+:root:not([data-bs-theme="dark"]) .hljs.inline.no-lang { color: #c2255c; }  /* 3.6 -> 5.4 */
+
+/* Dark theme, ground #2b2b2b. */
+[data-bs-theme="dark"] .hljs-regexp,
+[data-bs-theme="dark"] .hljs-template-tag      { color: #d19a76; }  /* 2.5 -> 5.8 */
+[data-bs-theme="dark"] .hljs-doctag            { color: #93c47d; }  /* 3.6 -> 7.0 */
+[data-bs-theme="dark"] .hljs-variable,
+[data-bs-theme="dark"] .hljs-template-variable { color: #d38fd9; }  /* 3.9 -> 5.9 */
+
+
+/* Semantic text utilities on tinted grounds. .text-primary, .text-success
+   and .text-danger each read from a single fixed --bs-*-rgb: acceptable on
+   plain white at ~4.5:1, but below AA on every tinted panel ground, and on
+   the dark page as well. Light gets Bootstrap's own -600 shades, which hold
+   the hue; dark reuses the *-text-emphasis tokens. Overriding `color`
+   rather than --bs-*-rgb leaves buttons, borders and backgrounds alone. */
+:root:not([data-bs-theme="dark"]) .text-primary { color: #0a58ca !important; }  /* 3.5 -> 5.0 worst */
+:root:not([data-bs-theme="dark"]) .text-success { color: #146c43 !important; }  /* 3.5 -> 5.0 worst */
+:root:not([data-bs-theme="dark"]) .text-danger  { color: #b02a37 !important; }  /* 3.5 -> 5.0 worst */
+
+[data-bs-theme="dark"] .text-primary {
+    color: var(--bs-primary-text-emphasis) !important;   /* 3.4 -> 6.4 */
+}
+
+/* Dark-mode .dimmed. MarkBind's #adb5bd is comfortable on the page
+   (8.1:1) but only 3.94:1 on the #495057 panels that examples and
+   embedded fragments sit on. Still clearly dimmer than body text. */
+[data-bs-theme="dark"] .dimmed {
+    color: #c2c8ce;                      /* 4.9:1 on panel, 9.1:1 on page */
+}
+
+/* MarkBind's sidebar "current page" link is var(--bs-primary), a fixed
+   #0d6efd: a borderline 4.5:1 on white and only 3.4:1 on the dark page.
+   Only visible at widths where the left sidebar is shown. */
+.site-nav-root a.current {
+    color: #0a58ca;                      /* 6.4:1 on white */
+}
+
+[data-bs-theme="dark"] .site-nav-root a.current {
+    color: var(--bs-primary-text-emphasis);   /* #6ea8fe, 6.4:1 on the page */
+}
+
+/* MarkBind popovers are floating-vue (.v-popper), not Bootstrap popovers --
+   the .popover class never appears in a built page. floating-vue dresses them
+   with its dropdown theme:
+
+       .v-popper--theme-dropdown .v-popper__inner { background:#fff; color:#000 }
+
+   MarkBind tries to darken that with
+
+       [data-bs-theme=dark] .v-popper__inner { background: var(--bs-popover-bg) }
+
+   but --bs-popover-bg is declared only inside Bootstrap's own .popover rule,
+   and a .v-popper__inner is never inside a .popover, so the variable is
+   undefined here. An undefined var() makes the declaration invalid at
+   computed-value time, so background falls back to transparent rather than to
+   the #fff it meant to replace -- and the rule never touches color at all.
+
+   In dark mode that leaves a panel at 1.00:1 with the page showing through it,
+   carrying #000 body text at 1.36:1. Only spans that set a color of their own,
+   such as %%dimmed%% text, stay readable, which is why a popover can look
+   half-legible rather than plainly broken.
+
+   Set the surface, the text, and the arrow together: the arrow carries its own
+   fill and border colors and stays white otherwise. */
+[data-bs-theme="dark"] .v-popper--theme-dropdown .v-popper__inner {
+    background: #2b3035;                 /* 1.16:1 lift off the page */
+    border-color: #495057;               /* 1.63:1 on the panel */
+    color: var(--bs-body-color);         /* #dee2e6, 10.2:1 on the panel */
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.5);
+}
+
+[data-bs-theme="dark"] .v-popper--theme-dropdown .v-popper__arrow-inner {
+    border-color: #2b3035;               /* matches the panel fill */
+}
+
+[data-bs-theme="dark"] .v-popper--theme-dropdown .v-popper__arrow-outer {
+    border-color: #495057;               /* matches the panel edge */
+}
+
+/* Algolia DocSearch. The widget ships a single, light palette and the CDN
+   stylesheet wires up no dark theme here, so it is pinned to that light
+   palette in both themes on purpose. Two reasons: the navbar is dark
+   whichever theme the page is in, so a light pill is the readable choice
+   on it either way; and the modal portals out to <body>, where a
+   half-themed panel would read worse than a consistently light one.
+
+   Nothing in the widget's own CSS breaks in dark mode. What breaks is the
+   site's element-level dark rules reaching into its markup, since the
+   shortcut keys are <kbd> and the modal footer is a <footer>. MarkBind
+   repaints both, and the modal inherits the dark body text color. Each is
+   put back below.
+
+   Its own #969faf muted color is only 2.3:1 on the #ebedf0 pill and 1.9:1
+   on a shortcut key, so both are darkened in both themes. */
+.DocSearch-Button,
+.DocSearch-Modal {
+    --docsearch-muted-color: #5c6370;    /* 5.2:1 on the light pill */
+}
+
+kbd.DocSearch-Button-Key,
+kbd.DocSearch-Commands-Key {
+    color: #4d5361;                      /* 5.5:1 on the key gradient */
+}
+
+/* MarkBind's dark <kbd> rule out-ranks the widget's own key styling: it
+   paints the key #2b3035 and its text #e9ecef, but only the background
+   *color*, so the light key gradient still covers it and the glyph ends up
+   at 1.2:1. Uncover the gradient and restore the key's own text. */
+[data-bs-theme="dark"] kbd.DocSearch-Button-Key,
+[data-bs-theme="dark"] kbd.DocSearch-Commands-Key {
+    background-color: transparent;
+    box-shadow: var(--docsearch-key-shadow);
+    color: #4d5361;                      /* 5.5:1 on the key gradient */
+}
+
+/* MarkBind's dark <footer> rule turns the modal's footer near-black inside
+   an otherwise light panel. */
+[data-bs-theme="dark"] footer.DocSearch-Footer {
+    background-color: var(--docsearch-footer-background);
+    color: var(--docsearch-text-color);   /* 16.7:1 on the white footer */
+}
+
+/* Text in the modal that sets no color of its own -- the start screen and
+   the no-results screen -- otherwise inherits the dark body color. */
+[data-bs-theme="dark"] .DocSearch-Modal {
+    color: var(--docsearch-text-color);   /* 15.4:1 on the modal */
+}
+
+/* CustardUI (the `custardui` plugin: the inline "Your GitHub username" fields,
+   the floating settings button, and the settings panel). Every piece of it is
+   a Svelte custom element with an open shadow root, so none of the site's
+   rules reach inside -- but custom properties inherit straight through a
+   shadow boundary, and the widget takes all of its colours from --cv-*
+   properties it declares on :root. That is the whole seam, and it is enough.
+
+   The widget already ships a full dark palette. It is keyed to an attribute
+   the widget sets on <html> itself, [data-cv-theme="dark"], from a top-level
+   `colorScheme` in custardui.config.json -- "light" (the default), "dark", or
+   "auto". None of those can track our theme: "auto" follows the OS
+   prefers-color-scheme, which is not the same thing as the site's own dark
+   mode button. So on a dark page the widget stays on its light palette, and
+   the username field paints --cv-text, rgba(0, 0, 0, .9), straight onto the
+   #212529 page -- #030404 composited, 1.33:1. Invisible, near enough.
+
+   Leave `colorScheme` unset. Setting it would make the widget's own dark
+   block, :root[data-cv-theme="dark"], live at the same (0,2,0) as the one
+   below but later in the cascade. Identical values, so dark would look the
+   same -- but "auto" with a dark OS and a light page would then paint the
+   widget dark on white, which is the bug again with the themes swapped.
+
+   So re-declare that dark palette under a trigger that does track: our own
+   [data-bs-theme="dark"]. The values below are the widget's own, copied
+   verbatim, so this switches its dark theme on rather than inventing one.
+
+   :root[data-bs-theme="dark"] rather than the bare attribute selector used
+   elsewhere in this file, because the widget's light defaults sit on a plain
+   :root, (0,1,0), in a stylesheet it injects at runtime -- i.e. after
+   main.css. A matching (0,1,0) here would lose on order. (0,2,0) does not,
+   and it is the specificity the widget's own dark block already uses.
+
+   Light mode needs no counterpart: the widget's defaults are the light
+   palette.
+
+   Four of its tokens are identical in both its palettes (--cv-primary,
+   --cv-modal-radius, --cv-card-radius, --cv-section-label-transform) and are
+   left alone. --cv-icon-bg and --cv-icon-color are skipped for a different
+   reason: custardui.config.json's `icon` block is applied as an inline style
+   on the button, and inline beats :root, so declaring them here would be
+   dead weight. The green settings button is configured, not themed.
+
+   The field's underline stays faint on purpose -- rgba(255, 255, 255, .1)
+   composites to #373b3e, 1.36:1, which is the same near-nothing that
+   rgba(0, 0, 0, .15) on white gives in light mode. The pencil icon, not the
+   rule, is what marks the field as editable. */
+:root[data-bs-theme="dark"] {
+    --cv-bg: #101722;                            /* settings panel ground */
+    --cv-text: #e2e8f0;                          /* 12.5:1 on the page, 14.6:1 on the panel */
+    --cv-text-secondary: rgba(255, 255, 255, 0.6);  /* #a6a8a9, 6.5:1 on the page */
+    --cv-border: rgba(255, 255, 255, 0.1);
+    --cv-bg-hover: rgba(255, 255, 255, 0.05);
+    --cv-primary-hover: #60a5fa;
+    --cv-danger: #f87171;
+    --cv-danger-bg: rgba(248, 113, 113, 0.1);
+    --cv-shadow: rgba(0, 0, 0, 0.5);
+    --cv-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --cv-input-bg: #1e293b;                      /* panel fields; 11.9:1 with --cv-text */
+    --cv-input-border: rgba(255, 255, 255, 0.1);
+    --cv-switch-bg: rgba(255, 255, 255, 0.1);
+    --cv-switch-knob: #e2e8f0;
+    --cv-modal-icon-bg: rgba(255, 255, 255, 0.08);
+    --cv-focus-ring: rgba(62, 132, 244, 0.5);
+}
