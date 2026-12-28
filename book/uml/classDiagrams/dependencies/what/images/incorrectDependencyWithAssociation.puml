@@ -1,0 +1,8 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam roundCorner 0
+skinparam shadowing false
+hide circle
+Class1 <-- Class2
+Class1 <.[#red]. Class2
+@enduml

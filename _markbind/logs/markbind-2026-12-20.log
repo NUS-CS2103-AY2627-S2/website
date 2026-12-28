@@ -1,0 +1,10 @@
+2026-12-19T18:33:54.396Z - [32minfo[39m: Website generation (lazy) started at 2:33:53 AM
+2026-12-19T18:33:55.082Z - [32minfo[39m: Building assets...
+2026-12-19T18:33:55.528Z - [32minfo[39m: Assets built
+2026-12-19T18:33:55.529Z - [32minfo[39m: Generating landing page...
+2026-12-19T18:33:56.180Z - [36mverbose[39m: Rendering page: /Users/damithch/Repos/nus-cs2103/cs2103-website-base/index.md
+2026-12-19T18:33:56.214Z - [32minfo[39m: Landing page built, other pages will be built as you navigate to them!
+2026-12-19T18:33:56.346Z - [32minfo[39m: Site data built
+2026-12-19T18:33:56.346Z - [32minfo[39m: Website generation (lazy) complete! Total build time: 2.578s
+2026-12-19T18:33:56.359Z - [32minfo[39m: Serving "/Users/damithch/Repos/nus-cs2103/cs2103-website-base/_site" at http://127.0.0.1:8080
+2026-12-19T18:33:56.359Z - [32minfo[39m: Press CTRL+C to stop ...

@@ -1,0 +1,135 @@
+<p><span class="dimmed"><strong><span>Project Management → Project Planning →
+</span></strong></span></p>
+<div id="title-and-body">
+<div><h4 id="work-breakdown-structure"><span>Work breakdown structure</span><a class="fa fa-anchor" href="#work-breakdown-structure" onclick="event.stopPropagation()"></a></h4></div>
+<div id="main">
+<div>
+<p><strong>A <span class="badge bg-term-highlight text-body-emphasis"><span class="large">Work Breakdown Structure (WBS)</span></span> is a hierarchical decomposition of the project’s total scope into smaller, manageable pieces of work.</strong> When managing projects, it is useful to divide the total work into smaller, well-defined units. Relatively complex tasks can be further split into subtasks. In complex projects, a WBS can also include prerequisite tasks and effort estimates for each task.</p>
+<cv-toggle xtoggle-id="examples">
+<div class="indented-level1 example">
+<box type="info" theme="light" seamless no-icon>
+<p><span style="position: relative; left: -32px; margin-right: -25px; background-color: var(--bs-light-border-subtle);" class="badge rounded-pill fs-6 fw-normal"><span><small><span class="dimmed"><span aria-hidden="true" class="fas fa-cube"></span> Example</span></small></span></span> The high-level tasks for a single iteration of a small project could look like the following:</p>
+<div class="font-monospace small">
+<div class="table-responsive"><table class="markbind-table table table-bordered table-striped"><thead>
+<tr>
+<th>Task ID</th>
+<th>Task</th>
+<th>Estimated Effort</th>
+<th>Prerequisite Task</th></tr></thead>
+<tbody class="table-group-divider"><tr>
+<td>A</td>
+<td>Analysis</td>
+<td>1 person day</td>
+<td>-</td></tr>
+<tr>
+<td>B</td>
+<td>Design</td>
+<td>2 person day</td>
+<td>A</td></tr>
+<tr>
+<td>C</td>
+<td>Implementation</td>
+<td>4.5 person day</td>
+<td>B</td></tr>
+<tr>
+<td>D</td>
+<td>Testing</td>
+<td>1 person day</td>
+<td>C</td></tr>
+<tr>
+<td>E</td>
+<td>Planning for next version</td>
+<td>1 person day</td>
+<td>D</td></tr></tbody></table></div></div></box></div></cv-toggle>
+<p><strong>The effort is traditionally measured in <span class="badge bg-term-highlight text-body-emphasis"><span class="large">person hour/day/month</span></span></strong> i.e., work that can be done by one person in one hour/day/month. The <em>Task ID</em> is a label for easy reference to a task. Simple labeling is suitable for a small project, while a more informative labeling system can be adopted for bigger projects.</p>
+<cv-toggle xtoggle-id="examples">
+<div class="indented-level1 example">
+<box type="info" theme="light" seamless no-icon>
+<p><span style="position: relative; left: -32px; margin-right: -25px; background-color: var(--bs-light-border-subtle);" class="badge rounded-pill fs-6 fw-normal"><span><small><span class="dimmed"><span aria-hidden="true" class="fas fa-cube"></span> Example</span></small></span></span> A WBS for a game development project:</p>
+ <div class="font-monospace small">
+ <table class="table">
+ <tbody>
+   <tr>
+     <th>Task ID</th>
+     <th>Task</th>
+     <th>Estimated Effort</th>
+     <th>Prerequisite Task</th></tr>
+   <tr>
+     <td>A</td>
+     <td>High level design</td>
+     <td>1 person day</td>
+     <td>-</td></tr>
+   <tr>
+     <td>B</td>
+     <td>
+       Detail design
+       <ol>
+         <li>User Interface</li>
+         <li>Game Logic</li>
+         <li>Persistency Support</li></ol></td>
+     <td>
+       2 person day
+       <ul>
+         <li>0.5 person day</li>
+         <li>1 person day</li>
+         <li>0.5 person day</li></ul></td>
+     <td>A</td></tr>
+   <tr>
+     <td>C</td>
+     <td>
+       Implementation
+       <ol>
+         <li>User Interface</li>
+         <li>Game Logic</li>
+         <li>Persistency Support</li></ol></td>
+     <td>
+       4.5 person day
+       <ul>
+         <li>1.5 person day</li>
+         <li>2 person day</li>
+         <li>1 person day</li></ul></td>
+     <td>
+       <ul>
+         <li>B.1</li>
+         <li>B.2</li>
+         <li>B.3</li></ul></td></tr>
+   <tr>
+     <td>D</td>
+     <td>System Testing</td>
+     <td>1 person day</td>
+     <td>C</td></tr>
+   <tr>
+     <td>E</td>
+     <td>Planning for next version</td>
+     <td>1 person day</td>
+     <td>D</td></tr></tbody></table></div></box></div></cv-toggle>
+<p><strong>All tasks should be well-defined.</strong> In particular, it should be clear as to when the task will be considered <em>done</em>.</p>
+<cv-toggle xtoggle-id="examples">
+<div class="indented-level1 example">
+<box type="info" theme="light" seamless no-icon>
+<p><span style="position: relative; left: -32px; margin-right: -25px; background-color: var(--bs-light-border-subtle);" class="badge rounded-pill fs-6 fw-normal"><span><small><span class="dimmed"><span aria-hidden="true" class="fas fa-cube"></span> Example</span></small></span></span> Ill-defined tasks and their better-defined counterparts:</p>
+<div class="font-monospace small">
+<div class="table-responsive"><table class="markbind-table table table-bordered table-striped"><thead>
+<tr>
+<th><span style="color: red"><span><strong><span aria-hidden="true" class="fas fa-thumbs-down"></span> Bad</strong></span></span></th>
+<th><span class="text-success"><span><span aria-hidden="true" class="fas fa-thumbs-up"></span></span> Better </span></th></tr></thead>
+<tbody class="table-group-divider"><tr>
+<td>more coding</td>
+<td>implement component X</td></tr>
+<tr>
+<td>do research on UI testing</td>
+<td>find a suitable tool for testing the UI</td></tr></tbody></table></div></div></box></div></cv-toggle></div>
+<div>
+<div><br>
+<h5 id="exercises"><span><span aria-hidden="true" class="glyphicon glyphicon-question-sign"></span></span><span><span aria-hidden="true" class="glyphicon glyphicon-ok-sign"></span></span> Exercises:<a class="fa fa-anchor" href="#exercises" onclick="event.stopPropagation()"></a></h5>
+<div><div><panel class="algolia-no-index"><template #header><p><span><span aria-hidden="true" class="glyphicon glyphicon-question-sign"></span></span><span><span aria-hidden="true" class="glyphicon glyphicon-ok-sign"></span></span> Which one is not a well-defined task?</p></template>
+<p>Which one these project tasks is not well-defined?</p>
+<ul radio-group="9211e" class="radio-list">
+<li class="radio-list-item"><label><input class="radio-list-input" name="9211e" type="radio"> a. Implement the 'delete' feature.</label></li>
+<li class="radio-list-item"><label><input class="radio-list-input" name="9211e" type="radio"> b. Fix bug #12315.</label></li>
+<li class="radio-list-item"><label><input class="radio-list-input" name="9211e" type="radio"> c. Do some more testing.</label></li>
+<li class="radio-list-item"><label><input class="radio-list-input" name="9211e" type="radio"> d. Choose a tool to draw UML diagrams.</label></li>
+<li class="radio-list-item"><label><input class="radio-list-input" name="9211e" type="radio"> e. Clarify submission requirements with the customer.</label></li></ul>
+<panel type="seamless" minimized class="algolia-no-index"><template #header><p><span><span aria-hidden="true" class="glyphicon glyphicon-ok-sign"></span></span> Answer</p></template>
+<p>(c)</p>
+<p>Explanation: ‘More testing’ is not well-defined. How much is ‘more’? ‘Test the delete functionality’ is a better-defined task.</p></panel></panel></div></div></div></div></div></div>

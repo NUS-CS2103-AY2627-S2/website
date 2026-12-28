@@ -1,0 +1,35 @@
+{
+    "keep": {
+        "days": false,
+        "amount": 5
+    },
+    "auditLog": "_markbind/logs/audit.json",
+    "files": [
+        {
+            "date": 1794823252591,
+            "name": "_markbind/logs/markbind-2026-11-16.log",
+            "hash": "1097ab22eaf08f924e5e66e5221deb955fccf3c6e7792d99ce00629192aed64f"
+        },
+        {
+            "date": 1795885431487,
+            "name": "_markbind/logs/markbind-2026-11-29.log",
+            "hash": "fd249deb83ce3e0d9b8aabd58eb35c8b328cb45256d764d3b8af541009ea6137"
+        },
+        {
+            "date": 1796979882382,
+            "name": "_markbind/logs/markbind-2026-12-11.log",
+            "hash": "0eb6708d85140de0ca0ffc96250c3b3ac1d0636c924bb8ff5532579c15997e3f"
+        },
+        {
+            "date": 1797705232765,
+            "name": "_markbind/logs/markbind-2026-12-20.log",
+            "hash": "9072d0c14a995b27318612c6d4c90f3c2a8e3bb5a8a45a94cf92d61b4a76227a"
+        },
+        {
+            "date": 1798460385338,
+            "name": "_markbind/logs/markbind-2026-12-28.log",
+            "hash": "b943e63b0199ee4d00aedc0ea32d780ba1787b1e689b78f4ef610f608fcd94f8"
+        }
+    ],
+    "hashType": "sha256"
+}
