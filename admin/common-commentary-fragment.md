@@ -14,7 +14,7 @@ We hope the **additional value Git-Mastery provides outweighs the inconvenience 
 <!-- ==================================================================================================== -->
 <div id="{{ slugify("SE: Intro") }}">
 
-Given this is a first course in SE, tradition demands that we start by defining the subject. However, let's not spend a lot of time going through lengthy/formal definitions of SE. Instead, let's take a quick look at the past, the present, and the future of SE. No doubt **SE is a field in turmoil**, and it is in our best interest to reflect on how things are going and what the future holds.
+Given this is a first course in SE, tradition demands that we start by defining the subject. However, **SE is a field in turmoil**, and it is more in our interest to reflect on how things are going and what the future holds. So, instead of going through lengthy/formal definitions of SE, let's take a quick look at the past, the present, and the future of SE.
 </div>
 <!-- ==================================================================================================== -->
                                              Requirements

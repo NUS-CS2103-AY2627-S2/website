@@ -1,18 +1,11 @@
 {% from "common/admin.njk" import show_admin_page with context %}
-{% from "common/macros.njk" import show_faq with context %}
+{% from "common/macros.njk" import embed_topic, show_faq with context %}
 
 {% call show_admin_page("courseExpectations") %}
 <div id="main">
 
 <p class="lead">Here are some important things the course expects of you.</p>
 
-<div tags="m--cs2103">
-
-## Prior Knowledge: Java and OOP
-
-This course requires you to write Java code almost every week, starting from the very first week. If your Java skills are rusty, please brush up on them.
-
-</div>
 <div id="use-of-ai-section">
 
 ## Use of AI
@@ -28,15 +21,15 @@ This course requires you to write Java code almost every week, starting from the
 
 * **No AI** use. Hand-code everything. Use AI as a 'smart search engine' to ask general questions.<br>
   {{ icon_info }} Use this level when doing SE tasks that are very new to you.{texts="['AI-1', 'AI-2', 'AI-3', 'AI-4', 'AI-5', 'AI-6']" t-class="badge rounded-pill bg-primary fw-bold text-light m-1"}
-* **Hand-code first, with AI's feedback:** You hand-code the first version as if there is no AI. Ask AI to review. Refine based on AI's feedback.<br>
-  {{ icon_info }} Operating at this level (on avearge) is !!enough to meet the minimum requirement of AI use!! the course expects.
+* **Hand-code first, with AI's feedback:** You hand-code the first version as in level AI-1. Ask AI to review. Refine based on AI's feedback.<br>
+  {{ icon_info }} Operating at this level (on average) is !!enough to meet the prescribed minimum requirement of AI use!!.
 * **Hand-code to start, get AI to finish**: You hand-code a minimal version, just a proof-of-concept. Get AI to strengthen it to a full-fledged version e.g., handle edge cases, add tests.
 * **'Think' and compare**: _Think_ of how you would do the task manually. Get AI to do it. Compare the solution you 'imagined' with the one AI produced.
 * **AI codes, you review**: Get AI to do the task. Review it yourself fully, including the code, tests, behavior etc.
 * **Full AI**: Get AI to do the task, fully, including the review. Only review the outcome (e.g., the feature behavior).<br>
   {{ icon_info }} Use this level sparingly, if at all. As you will be graded for code quality, it is not prudent not to review the AI-generated code at all.
 
-**++Which level to use?++ Depends on the task, how well can do the task manually, and your learning goals.**
+**++Which level to use?++ Depends on the task, how well you can do the task manually, and your learning goals.**
 
 * Hand-coding will teach you basic SE skills. Using AI more will save time and also teach you how to use AI for SE.
 * **Recommended: First learn to do the task manually** (i.e., Levels AI-1, AI-2).<br>
@@ -45,22 +38,55 @@ This course requires you to write Java code almost every week, starting from the
 
 <box type="info" seamless theme="primary" id="which-ai-tool-to-use">
 
-**++Which AI tool to use?++ You may use any available AI tools.** The AI guidance we provide assumes you have access to at least one standard-tier AI tool, **such as the following ones, which are freely available to all SoC students**:
+**++Which AI tool to use?++ You may use any available AI tools.** The AI guidance we provide assumes you have access to at least one standard-tier AI tool, **such as the following ones that are free for SoC students**:
 
 The [AI@SoC page](https://mysoc.nus.edu.sg/category/ai/) includes the following:
 
 * ChatGPT:  First, sign up through https://nusitintranet.nus.edu.sg/gen-ai (accessible via NUS VPN if outside campus) -- This NUS-wide subscription does not come with Codex credits but SoC students will receive a monthly allocation of Codex credit through this account (paid by SoC).<br>
   Non-SoC students taking this course should onboard onto the NUS-wide ChatGPT account first and then file a ticket at https://rt.comp.nus.edu.sg/ requesting Codex credit.
 * Gemini (and Antigravity).<br>
-  Non-SoC students taking this course needs an SoC account to access Gemini. They can create/re-enable their SoC account via https://mysoc.nus.edu.sg/~newacct<br>
-  If you encounter any issues, file a ticked via https://rt.comp.nus.edu.sg directly.
+  Non-SoC students taking this course need an SoC account to access Gemini. They can create/re-enable their SoC account via https://mysoc.nus.edu.sg/~newacct<br>
+  If you encounter any issues, file a ticket via https://rt.comp.nus.edu.sg directly.
 
 The AI tool use required for CS2103/T course tasks is expected to be well within the usage limits of a single standard-tier subscription (i.e., the S$30/month tiers of ChatGPT and Claude) and the limits of the free subscriptions provided by SoC.
 </box>
 
 {{ show_faq("useAiCode") }}
 
+### Overuse of AI{.text-danger}
+
+Overuse of AI can be detrimental to your learning and can affect the learning experience of your classmates. 
+
+****Overuse of AI affecting your own learning:****{.text-danger}
+
+* **We provide guidance on how to use AI to enhance your learning rather than hinder it. But we do not police this aspect.** We assume you are mature enough to make the choice that is right for you. For example, if you use AI a bit more than the recommended level to save time for a course that is more important to you, that could still be the right choice for you.
+* **Our assessments ensure that using AI without learning the fundamentals lowers your marks**. Irrespective of whether you use AI to do course tasks, you are still expected to know what AI is doing and understand the underlying fundamentals. Some of these fundamentals will be tested in the final exam. For example, if you did all project tasks using AI, you will not be able to answer a question about a scenario related to a project activity. 
+
+****Overuse of AI affecting your classmates' learning:****{.text-danger}
+
+**We aim to deter and penalize overuse of AI that affects your classmates' learning.** For example, dumping loads of AI-generated code into the project without reviewing it can cause your teammates to spend more time than necessary reviewing the code. Your lack of understanding of the fundamentals will also affect the team's ability to communicate and collaborate effectively.
+
+Here are some ways we will detect and penalize this category of AI overuse:
+
+* Students will rate team members on the extent to which their AI overuse hindered the project.
+* Grading rubrics will include criteria to assess the level of AI slop in submitted work.
+* We'll provide ways to report low-value AI-generated forum posts.
+
+Also see:
+{{ embed_topic("appendixD-help.md#using-ai-in-forum-posts", "Appendix D: Getting Help (extract) " + icon_embedding + " ==Guidance on Using AI in Forum Posts==", indent=1) }}
+
 </div>
+
+<div tags="m--cs2103">
+
+## Prior Knowledge: Java and OOP
+
+This course requires you to write Java code almost every week, starting from the very first week. Brush up on your Java skills if necessary. 
+
+You are expected to be familiar with OOP basics, although we provide some review material (labeled as _prerequisite topics_ %%{{ prereq_no_stars }}%%) for you to refresh your knowledge.
+
+</div>
+
 
 ## Workload
 
@@ -68,6 +94,16 @@ As {{ marks_ca }}% of this course is based on CA (see <trigger trigger="click" f
 * Note that the **course contains more things than a typical student can do**, so that even the strongest students have enough opportunities to learn as much as they wish to.
 * This means it is ==perfectly OK if you don't have time to learn everything the course offers==. Control your workload based on the time you spend on the course in a week, e.g., 1-1.5 days per week.
 * We have provided a _topic levels_ system (explained below) to guide you when prioritizing what to do.
+
+<box type="important" seamless>
+
+**Changes to the workload due to AI use**{.text-danger} 
+
+The workload of this course has been reduced significantly (compared to pre-AI versions), although most of the work can now be done with AI in less time. Reasons:
+
+* To make room for learning AI tools.
+* To avoid overloading students who prefer to minimize AI use and do more manual work.
+</box>
 
 <modal large header="Grade breakdown" id="modal:expectations-gradeBreakdown">
   <pic eager src="gradeBreakdown.png" no-validation />

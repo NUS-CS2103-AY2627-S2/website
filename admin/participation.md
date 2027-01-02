@@ -10,7 +10,7 @@
 
 * **Ways you can earn weekly participation points:**
 
-  * Weekly quiz(es), if any:
+  * **Weekly quiz(es)**, if any:
     * Quizzes open around the {{ lecture_name }} time and stay open until the next {{ lecture_name_short }} starts. In some weeks, there will be two quizzes %%(because two smaller quizzes are easier for you to manage than one big quiz)%%.
     * If multiple attempts are allowed, we take the _best_ attempt, not the _latest_ attempt.
     * When awarding participation points for quizzes, we look for two conditions:
@@ -24,7 +24,7 @@
     * 3 points if you submitted correct solutions for at least 75% of the exercises
     * 2 points if you submitted correct solutions for 50-74% of the exercises
     * 1 point if you submitted correct solutions for 25-49% of the exercises{% endif %}
-  * Other activities related to the course (e.g., submitting a survey) can earn participation points too.
+  * **Other activities** related to the course (e.g., submitting a survey) can earn participation points too.
     * Such participation-graded activities can be identified by the icon {{ icon_graded }}.
     * Each such activity earns 2 points unless specified otherwise.
     * Refer to the activity description for evaluation criteria.

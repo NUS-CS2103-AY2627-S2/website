@@ -23,8 +23,8 @@
 * {% if cs2103 %}**There is no lecture in Week 1**. Instead, we are giving you a series of pre-recorded briefing videos (listed in the panel below), so that you can get started early.<br>
   **Our first lecture will be in Week 2** ({{ get_date(date_first_lecture, 7, time="1600-1800") }}), delivered in hybrid mode. {% else %}**Our first {{ lecture_name }}** will be on {{ get_date(date_first_lecture, time="") }}. {% endif %}
 * **Our tutorials start in Week 3.**
-* **If you are bookmarking the course website in your browser**, bookmark the URL `{{ url_course_website }}` (i.e., the base URL, without pointing to any specific page).<br>
-   Reason: This base URL will take you to the schedule page of the current week automatically.{% if cs2103 %}
+* **If you are bookmarking the course website in your browser**, bookmark the base URL `{{ url_course_website }}`, not the URL of a specific page.<br>
+   Reason: In future weeks, this base URL will take you to the schedule page of the current week automatically.{% if cs2103 %}
 * **[{{ course }}==T== Students]** (not applicable to CS2103):
   * Of the many weekly sessions that appear under {{ course }}T, only two actually belong to {{ course }}T. They are the lecture slot on {{ day_lecture }} {{ time_t_lecture_start }}-{{ time_t_lecture_end }}, and the 1-hour tutorial slot. The other 3-hour slots belong to the CS2101 course.<br>
     ==All CS2101 sessions start in Week 1==.

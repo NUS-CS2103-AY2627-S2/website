@@ -7,8 +7,6 @@
 
 {{ icon_important_big_red }} The [_Weekly Schedule Page_]({{baseUrl}}/schedule/index.html) is your main source of information for {{ course_pair }}. You will need to refer to it weekly. For an overview of the full semester's schedule, refer to the [Full Timeline](../schedule/timeline.html) page.
 
-{{ icon_info }} More details for the upcoming weeks will be added as the weeks progress. In general, ==information given more than one week in advance should be treated as _tentative_==.
-
 <include src="../book/about/usage.md#browsers" />
 {% set icon_layers = ":fas-layer-group:" %}
 ### Information layers{.text-white .bg-secondary .p-2}
@@ -26,7 +24,7 @@ Less important info
 
 </panel><p/>
 
-<panel header="%%Some less important info in a border-less panel%%" type="seamless">
+<panel header="%%Some less important info in a borderless panel%%" type="seamless">
 
 Less important info
 
@@ -105,6 +103,10 @@ Use the search box in the top navigation bar to search for keywords in the websi
 ### Printing Textbook Content{.text-white .bg-secondary .p-2}
 
 **[The Textbook page]({{ baseUrl }}/se-book-adapted/index.html) provides printer-friendly and study-friendly versions** — omitting non-examinable topics and focusing on content more relevant to studying for the exam — for each chapter and the whole book %%(indicated by {{icon_print}} icon)%%. You can use them for saving as PDF files or printing.
+
+### AI Use on this Website{.text-white .bg-secondary .p-2}
+
+**AI tools are used to generate some content (about 20%) on this website**. We have reviewed and edited the AI-generated content to ensure that it is accurate and readable. If you find any errors or feel some parts read like AI slop, please send feedback to the course email `{{ course_email }}`.
 
 ### Making this Website Better{.text-white .bg-secondary .p-2}
 

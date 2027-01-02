@@ -60,6 +60,7 @@ The product website and the user guide:
 
 * **Provide enough guidance** to the user. Cover all non-trivial features.
 * **No major formatting errors** in the published view.
+* **No AI slop** that adds noise without adding value. It is OK to use AI to generate content, but you must review and edit it to trim away the slop and ensure a good level of readability.
 </box>
 </div>
 

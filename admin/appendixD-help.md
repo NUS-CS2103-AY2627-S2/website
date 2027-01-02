@@ -62,6 +62,8 @@
 * **Ask AI for concise text**, for example, by setting a word limit. Verbosity is a common complaint about AI-generated posts.
 * **Nudge others gently in the right direction.** When you feel a post is low-value, suggest gently how it can be better or why it might not matter to this audience. This also makes you practice evaluating the value of AI-generated work critically.
 
+{{ icon_important_big_red }} **If you spot a low-value AI-generated post, please flag it** by writing to `{{ course_email }}` with the post link and a short explanation of why you think it is low-value. This helps us keep the forum useful for everyone.
+
 {% endcall %}
 </div>
 

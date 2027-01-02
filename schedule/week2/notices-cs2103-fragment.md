@@ -3,7 +3,7 @@
 
 <box type="important" seamless>
 
-**Umm... you've finished [Week 1 tasks](../week1/index.html) already, right?** If not, please finish them first before starting on this week's tasks.
+**Umm... you've finished [Week 1 tasks](../week1/index.html) already, right?** If not, finish them before starting on this week's tasks.
 
 </box>
 
@@ -11,6 +11,7 @@
 
 **Noticed any issues (==even minor typos==) in the course website (or in [se-edu/guides](https://se-education.org/guides/) or in [git-mastery.org](https://git-mastery.org))?** Have suggestions for improvements? Noticed a part that wasn't clear?<br>
 **You can earn [bonus participation points](../../admin/participation.md)** by reporting them in the [forum]({{ url_forum }}).<br>
+{{ embed_topic(baseUrl + "/admin/appendixD-help.md#using-ai-in-forum-posts", "Appendix D: Getting Help (extract) " + icon_embedding + " ==Guidance on Using AI in Forum Posts==", indent=1) }}
 </box>
 
 <panel type="info" header="##### ==[MUST-WATCH]== Briefing Videos for Week 2" peek >

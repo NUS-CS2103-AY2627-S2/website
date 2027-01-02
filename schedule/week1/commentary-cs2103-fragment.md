@@ -30,7 +30,7 @@ Phew. We are done with the prereq topics. It's time to move to new topics for th
 <!-- ---------------------------------------------------------------------------- -->
 {% call topic_preamble("RCS: Getting Started with Git", reuse=false) %}
 
-Next is the second of this week's topics:
+Next is the second portion of this week's topics:
 
 <include src="../../admin/common-commentary-fragment.md#git-mastery-preamble" />
 
@@ -39,7 +39,7 @@ Next is the second of this week's topics:
 Unless you are an experienced Git user, **you are strongly encouraged to do the Git-Mastery exercises, and enable online tracking of progress via the companion app** so that we can recognize your Git-Mastery progress as an optional [participation]({{ baseUrl }}/admin/participation.md) activity.
 </box>
 
-This week, we start with Tour 1.
+This week, we start with Git-Mastery Tour 1.
 {% endcall %}
 <!-- ---------------------------------------------------------------------------- -->
 {% call topic_followup("RCS: Getting Started with Git", reuse=false) %}

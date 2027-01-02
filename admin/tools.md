@@ -80,7 +80,7 @@ Follow the tutorial [_Using the Codex Desktop App_ at SE-EDU Guides](https://se-
 
 ##### :fas-comment: Forum %%(for discussions, asking admin questions, seeking help, etc.)%%
 * **The preferred channel for course-related communication is the `forum` on GitHub** ==[{{url_forum}}]({{url_forum}})== (not the Canvas forum)
-* When communicating with instructors, use the forum. Use private channels (e.g., emails, private messages, face-to-face, private chat groups) only when the forum is not suitable. %%Rationale: 1. More classmates can benefit from the discussions, 2. It is also safer because the prof can monitor information you receive for accuracy%%.
+* When communicating with instructors, use the forum. Use private channels (e.g., emails, private messages, face-to-face, private chat groups) only when the forum is not suitable. %%Rationale: 1. More classmates can benefit from the discussions, 2. It is also safer because the prof(s) can monitor information you receive for accuracy%%.
 <div tags="m--cs2103 m--cs2113">
 
 * You are encouraged to help others in the forum (e.g., share tips, help with technical problems). ==We consider forum participation for grading (for [participation](participation.md)) and when recruiting tutors.==
@@ -120,24 +120,26 @@ We encourage all students to ==_watch_ [the forum]({{ url_forum }})== to get ale
 
 ## Tool: The IDE
 
-**[IntelliJ IDEA](https://www.jetbrains.com/idea/) is the recommended IDE** for course-related programming work. Using an IDE is strongly recommended but is not compulsory.
+Using an IDE is strongly recommended but is not compulsory.
 
-Our IntelliJ **IDEA resources can be found at [se-edu/guides](https://se-education.org/guides/)**.
+**Recommended IDEs: [IntelliJ IDEA](https://www.jetbrains.com/idea/) and [VS Code](https://code.visualstudio.com/)** for course-related programming work. 
+
+**Our IDE guides: [IntelliJ IDEA](https://se-education.org/guides/tutorials/intellij.html) | [VS Code](https://se-education.org/guides/tutorials/vscode.html)**.
 
 <box type="warning" seamless>
 
 **Use other IDEs at your own risk**, because:<br>
-a) course materials are optimized for IntelliJ, and<br>
+a) course materials are optimized for the above two, and<br>
 b) we won't be able to help you if you run into problems while using any other IDE.
 
-That said, we have also provided many **resources for VS Code at [se-edu/guides](https://se-education.org/guides/)**.
 </box>
 
 <box>
 
 <span class="text-purple">**:fas-hard-hat: Preparation:**</span>
-* Install the IDE on your computer. You may use the IntelliJ community edition (free) or the ultimate edition (free for students).
-* If you have an older version of the IDE, we recommend updating to the latest version.
+
+* Install the IDE on your computer.
+* Get familiar with its basic features.
 </box>
 
 </div><!-- ----------------------------------------------------------------------------------------------------- -->
